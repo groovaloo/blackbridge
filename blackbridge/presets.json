@@ -1,0 +1,511 @@
+[
+  {
+    "id": "sven_nykvist_the_sacrifice",
+    "colorist": "Sven Nykvist",
+    "director": "Andrei Tarkovsky",
+    "film": "The Sacrifice",
+    "year": 1986,
+    "description": "Naturalistic, soft Nordic daylight. Nykvist shot most of Bergman's films and this, Tarkovsky's last film. Gentle desaturation, warm-leaning highlights, cool-leaning shadows via a small RGB offset split -- approximation, not a scientific match, first pass to react to and refine.",
+    "cdl": {
+      "slope": "1.0 0.95 0.85",
+      "offset": "0.02 0.0 -0.02",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.85
+    },
+    "naturalism": 9,
+    "style_tags": [
+      "natural",
+      "daylight",
+      "muted"
+    ]
+  },
+  {
+    "id": "vadim_yusov_solaris",
+    "colorist": "Vadim Yusov",
+    "director": "Andrei Tarkovsky",
+    "film": "Solaris",
+    "year": 1972,
+    "description": "Cool, clinical. Yusov also shot Ivan's Childhood and Andrei Rublev. Leaning on the Solaris space-station sterility here: a slight cyan/cool push, controlled and a bit clinical rather than warm.",
+    "cdl": {
+      "slope": "0.95 1.0 1.05",
+      "offset": "-0.01 0.0 0.02",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.8
+    },
+    "naturalism": 5,
+    "style_tags": [
+      "clinical",
+      "cool",
+      "sci-fi"
+    ]
+  },
+  {
+    "id": "georgy_rerberg_mirror",
+    "colorist": "Georgy Rerberg",
+    "director": "Andrei Tarkovsky",
+    "film": "Mirror",
+    "year": 1975,
+    "description": "Warm, golden, nostalgic. Rerberg also started shooting Stalker in 1977 before that footage was ruined in Mosfilm's lab (a Kodak stock processing error, by the most common account) and Tarkovsky had to reshoot the whole film with Knyazhinsky instead. This preset is for the Mirror look, not the lost Stalker footage.",
+    "cdl": {
+      "slope": "1.05 1.0 0.9",
+      "offset": "0.03 0.01 -0.02",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.75
+    },
+    "naturalism": 6,
+    "style_tags": [
+      "warm",
+      "nostalgic"
+    ]
+  },
+  {
+    "id": "alexander_knyazhinsky_stalker",
+    "colorist": "Alexander Knyazhinsky",
+    "director": "Andrei Tarkovsky",
+    "film": "Stalker",
+    "year": 1979,
+    "description": "Murky, desaturated, sickly green-brown -- the Zone, reshot from scratch after Rerberg's original 1977 footage was lost. Push saturation low, lift shadows slightly, pull blue down hard.",
+    "cdl": {
+      "slope": "0.9 0.95 0.75",
+      "offset": "0.04 0.02 -0.03",
+      "power": "1.1 1.0 0.95",
+      "saturation": 0.5
+    },
+    "naturalism": 3,
+    "style_tags": [
+      "desaturated",
+      "sickly",
+      "sci-fi",
+      "stylized"
+    ]
+  },
+  {
+    "id": "giuseppe_lanci_nostalghia",
+    "colorist": "Giuseppe Lanci",
+    "director": "Andrei Tarkovsky",
+    "film": "Nostalghia",
+    "year": 1983,
+    "description": "Muted, sepia-grey, misty. Lanci shot Tarkovsky's first film made outside the USSR, in Italy -- long hazy takes, decayed buildings, fog and water. Heavier desaturation than the others, warm-grey cast, lifted/hazy shadows rather than punchy contrast.",
+    "cdl": {
+      "slope": "1.0 0.98 0.9",
+      "offset": "0.03 0.02 0.0",
+      "power": "0.95 0.95 0.95",
+      "saturation": 0.55
+    },
+    "naturalism": 6,
+    "style_tags": [
+      "muted",
+      "misty",
+      "sepia"
+    ]
+  },
+  {
+    "id": "vittorio_storaro_apocalypse_now",
+    "colorist": "Vittorio Storaro",
+    "director": "Francis Ford Coppola",
+    "film": "Apocalypse Now",
+    "year": 1979,
+    "award": "Academy Award, Best Cinematography, 1980",
+    "description": "Saturated orange/red (napalm, fire, jungle dusk) against deep crushed shadow, high contrast, surreal colored-gel lighting. Vivid and punchy, not naturalistic.",
+    "cdl": {
+      "slope": "1.05 1.0 0.85",
+      "offset": "0.02 0.0 -0.03",
+      "power": "1.05 1.0 0.95",
+      "saturation": 1.15
+    },
+    "naturalism": 2,
+    "style_tags": [
+      "saturated",
+      "high-contrast",
+      "stylized",
+      "war"
+    ]
+  },
+  {
+    "id": "roger_deakins_blade_runner_2049",
+    "colorist": "Roger Deakins",
+    "director": "Denis Villeneuve",
+    "film": "Blade Runner 2049",
+    "year": 2017,
+    "award": "Academy Award, Best Cinematography, 2018",
+    "description": "Restrained, painterly, cool-neutral overall with deep blacks -- moody rather than vivid, dusty haze. (The film swings hard between orange Vegas and cold LA blue scene to scene; this is a middle-ground base, not either extreme.)",
+    "cdl": {
+      "slope": "1.0 1.0 1.05",
+      "offset": "0.0 -0.01 0.02",
+      "power": "0.95 0.95 0.95",
+      "saturation": 0.75
+    },
+    "naturalism": 5,
+    "style_tags": [
+      "cool",
+      "moody",
+      "sci-fi",
+      "painterly"
+    ]
+  },
+  {
+    "id": "emmanuel_lubezki_the_revenant",
+    "colorist": "Emmanuel Lubezki",
+    "director": "Alejandro G. Inarritu",
+    "film": "The Revenant",
+    "year": 2015,
+    "award": "Academy Award, Best Cinematography, 2016 (third consecutive win)",
+    "description": "Natural light only, cold wintery blue-grey, muted earth tones, overcast naturalism -- true to life, not stylized.",
+    "cdl": {
+      "slope": "0.95 0.98 1.05",
+      "offset": "-0.01 0.0 0.02",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.7
+    },
+    "naturalism": 10,
+    "style_tags": [
+      "natural",
+      "naturalistic",
+      "overcast",
+      "cold"
+    ]
+  },
+  {
+    "id": "kazuo_miyagawa_rashomon",
+    "colorist": "Kazuo Miyagawa",
+    "director": "Akira Kurosawa",
+    "film": "Rashomon",
+    "year": 1950,
+    "award": "Golden Lion, Venice Film Festival, 1951",
+    "description": "Black and white film -- famous for pointing a camera directly at the sun through forest canopy for the first time, dappled dramatic light. Approximated here as near-monochrome with high contrast rather than a literal grayscale conversion, so it still reads as a 'look' on color footage.",
+    "cdl": {
+      "slope": "1.0 1.0 0.98",
+      "offset": "0.0 0.0 0.0",
+      "power": "1.15 1.15 1.1",
+      "saturation": 0.15
+    },
+    "naturalism": 4,
+    "style_tags": [
+      "black-and-white",
+      "stylized"
+    ]
+  },
+  {
+    "id": "christopher_doyle_2046",
+    "colorist": "Christopher Doyle",
+    "director": "Wong Kar-wai",
+    "film": "2046",
+    "year": 2004,
+    "award": "Best Artistic Contribution, Cannes Film Festival, 2004",
+    "description": "Hyper-saturated red and magenta, moody nightclub neon, stylized and vivid -- Doyle's regular Wong Kar-wai look (also Chungking Express, In the Mood for Love).",
+    "cdl": {
+      "slope": "1.1 0.95 1.05",
+      "offset": "0.02 -0.01 0.01",
+      "power": "1.0 1.0 1.0",
+      "saturation": 1.3
+    },
+    "naturalism": 1,
+    "style_tags": [
+      "neon",
+      "saturated",
+      "stylized",
+      "sci-fi"
+    ]
+  },
+  {
+    "id": "robby_muller_paris_texas",
+    "colorist": "Robby Muller",
+    "director": "Wim Wenders",
+    "film": "Paris, Texas",
+    "year": 1984,
+    "award": "Palme d'Or, Cannes Film Festival, 1984",
+    "description": "American desert palette -- warm sunset orange/red, neon motel signs against wide open sky, slightly faded/pastel rather than punchy.",
+    "cdl": {
+      "slope": "1.05 1.0 0.9",
+      "offset": "0.03 0.01 -0.01",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.9
+    },
+    "naturalism": 6,
+    "style_tags": [
+      "warm",
+      "sunset",
+      "neon"
+    ]
+  },
+  {
+    "id": "gordon_willis_the_godfather",
+    "colorist": "Gordon Willis",
+    "director": "Francis Ford Coppola",
+    "film": "The Godfather",
+    "year": 1972,
+    "award": "Honorary Academy Award, 2010 (not awarded competitively at the time)",
+    "description": "\"The Prince of Darkness.\" Deep amber/sepia interiors, heavy low-key shadow, faces often half-lit, hard crush on blue and green. Very warm overall cast.",
+    "cdl": {
+      "slope": "1.1 1.0 0.8",
+      "offset": "0.03 0.0 -0.04",
+      "power": "1.0 0.95 0.9",
+      "saturation": 0.75
+    },
+    "naturalism": 4,
+    "style_tags": [
+      "amber",
+      "low-key",
+      "shadow",
+      "stylized"
+    ]
+  },
+  {
+    "id": "hoyte_van_hoytema_oppenheimer",
+    "colorist": "Hoyte van Hoytema",
+    "director": "Christopher Nolan",
+    "film": "Oppenheimer",
+    "year": 2023,
+    "award": "Academy Award, Best Cinematography, 2024",
+    "description": "Warm, filmic, punchy contrast, desert New Mexico tones -- the color/subjective sections specifically (the film also has stark high-contrast B&W sections for the objective/Strauss timeline, not represented here).",
+    "cdl": {
+      "slope": "1.05 1.0 0.92",
+      "offset": "0.02 0.0 -0.01",
+      "power": "1.05 1.02 1.0",
+      "saturation": 0.95
+    },
+    "naturalism": 5,
+    "style_tags": [
+      "warm",
+      "punchy",
+      "filmic"
+    ]
+  },
+  {
+    "id": "nestor_almendros_days_of_heaven",
+    "colorist": "Nestor Almendros",
+    "director": "Terrence Malick",
+    "film": "Days of Heaven",
+    "year": 1978,
+    "award": "Academy Award, Best Cinematography, 1979",
+    "description": "Legendary \"magic hour\" cinematography -- shot largely at dusk/twilight, golden amber glow, soft warm natural light over wheat fields. Painterly warmth, not oversaturated.",
+    "cdl": {
+      "slope": "1.08 1.0 0.85",
+      "offset": "0.04 0.01 -0.02",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.95
+    },
+    "naturalism": 8,
+    "style_tags": [
+      "natural",
+      "golden-hour",
+      "naturalistic"
+    ]
+  },
+  {
+    "id": "takao_saito_kagemusha",
+    "colorist": "Takao Saito",
+    "director": "Akira Kurosawa",
+    "film": "Kagemusha",
+    "year": 1980,
+    "award": "Palme d'Or, Cannes Film Festival, 1980",
+    "description": "Bold, painterly Japanese period color -- Kurosawa's late-period 'moving paintings' use of color, rich saturated reds and golds (armor, flags) against muted earth backgrounds.",
+    "cdl": {
+      "slope": "1.05 1.0 0.95",
+      "offset": "0.02 0.0 -0.01",
+      "power": "1.0 1.0 1.0",
+      "saturation": 1.1
+    },
+    "naturalism": 2,
+    "style_tags": [
+      "painterly",
+      "period",
+      "stylized"
+    ]
+  },
+  {
+    "id": "andrzej_sekula_pulp_fiction",
+    "colorist": "Andrzej Sekula",
+    "director": "Quentin Tarantino",
+    "film": "Pulp Fiction",
+    "year": 1994,
+    "award": "No cinematography award -- the film won the Palme d'Or, but for direction/screenplay, not photography",
+    "description": "Saturated neon yellows (diner, apartment lighting), harsh nighttime shadow, grainy 90s indie texture. Warm and punchy, defined a look for a generation of imitators.",
+    "cdl": {
+      "slope": "1.08 1.02 0.85",
+      "offset": "0.02 0.01 -0.02",
+      "power": "1.0 1.0 1.0",
+      "saturation": 1.05
+    },
+    "naturalism": 3,
+    "style_tags": [
+      "neon",
+      "saturated",
+      "grainy",
+      "stylized"
+    ]
+  },
+  {
+    "id": "chung_chunghoon_oldboy",
+    "colorist": "Chung Chung-hoon",
+    "director": "Park Chan-wook",
+    "film": "Oldboy",
+    "year": 2003,
+    "award": "Grand Prix, Cannes Film Festival, 2004",
+    "description": "Cold teal-green, high contrast, moody -- the signature look of 2000s Korean New Wave stylized-violence cinema.",
+    "cdl": {
+      "slope": "0.95 1.02 0.98",
+      "offset": "-0.01 0.01 0.01",
+      "power": "1.05 1.0 1.0",
+      "saturation": 0.8
+    },
+    "naturalism": 2,
+    "style_tags": [
+      "cold",
+      "high-contrast",
+      "stylized",
+      "neo-noir"
+    ]
+  },
+  {
+    "id": "bill_pope_the_matrix",
+    "colorist": "Bill Pope",
+    "director": "The Wachowskis",
+    "film": "The Matrix",
+    "year": 1999,
+    "award": "No major cinematography award, but arguably the most visually influential look of its era",
+    "description": "The iconic green digital tint -- a cool teal-green cast throughout, harsh cyberpunk contrast.",
+    "cdl": {
+      "slope": "0.92 1.05 0.9",
+      "offset": "0.0 0.02 -0.01",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.85
+    },
+    "naturalism": 1,
+    "style_tags": [
+      "green-tint",
+      "cyberpunk",
+      "sci-fi",
+      "stylized"
+    ]
+  },
+  {
+    "id": "bruno_delbonnel_amelie",
+    "colorist": "Bruno Delbonnel",
+    "director": "Jean-Pierre Jeunet",
+    "film": "Amelie",
+    "year": 2001,
+    "award": "BAFTA nomination, Best Cinematography, 2002",
+    "description": "Saturated warm green/gold/red whimsical palette -- one of the most imitated 'looks' of the 2000s, the European pop counterpoint to Pulp Fiction and Oldboy.",
+    "cdl": {
+      "slope": "1.05 1.03 0.85",
+      "offset": "0.02 0.01 -0.02",
+      "power": "1.0 1.0 1.0",
+      "saturation": 1.15
+    },
+    "naturalism": 2,
+    "style_tags": [
+      "saturated",
+      "whimsical",
+      "stylized"
+    ]
+  },
+  {
+    "id": "josee_deshaies_the_beast",
+    "colorist": "Josee Deshaies",
+    "director": "Bertrand Bonello",
+    "film": "The Beast (La Bete)",
+    "year": 2023,
+    "award": "Personal pick (Nuno) -- no major cinematography award",
+    "description": "The film splits across three timelines (1910 warm/golden, 2014 neutral, 2044 cold/artificial) with a distinct color code for each. This preset represents the near-future 2044 strand -- sterile, blue-grey, artificial -- the most visually distinctive of the three.",
+    "cdl": {
+      "slope": "0.92 0.98 1.08",
+      "offset": "-0.01 0.0 0.03",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.65
+    },
+    "naturalism": 5,
+    "style_tags": [
+      "mixed",
+      "sci-fi",
+      "neutral"
+    ]
+  },
+  {
+    "id": "derek_vanlint_alien",
+    "colorist": "Derek Vanlint",
+    "director": "Ridley Scott",
+    "film": "Alien",
+    "year": 1979,
+    "award": "No major cinematography award, but a foundational sci-fi visual reference",
+    "description": "Deep crushed blacks, industrial ship interiors lit by amber and blue warning lights, sickly green CRT screens, claustrophobic high contrast, blue-tinted deep space exteriors.",
+    "cdl": {
+      "slope": "0.95 1.0 1.05",
+      "offset": "0.0 0.01 0.03",
+      "power": "0.9 0.92 0.95",
+      "saturation": 0.7
+    },
+    "naturalism": 3,
+    "style_tags": [
+      "dark",
+      "industrial",
+      "sci-fi",
+      "stylized"
+    ]
+  },
+  {
+    "id": "gilbert_taylor_star_wars",
+    "colorist": "Gilbert Taylor",
+    "director": "George Lucas",
+    "film": "Star Wars (A New Hope)",
+    "year": 1977,
+    "award": "BAFTA Award, Best Cinematography, 1978",
+    "description": "Classic warm adventure-serial look -- golden desert (Tatooine), cool deep space, minimally stylized by modern standards. The saga used many different cinematographers across its decades; this represents the original entry point only.",
+    "cdl": {
+      "slope": "1.03 1.0 0.93",
+      "offset": "0.02 0.0 -0.01",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.95
+    },
+    "naturalism": 4,
+    "style_tags": [
+      "warm",
+      "adventure",
+      "sci-fi",
+      "stylized"
+    ]
+  },
+  {
+    "id": "greig_fraser_dune",
+    "colorist": "Greig Fraser",
+    "director": "Denis Villeneuve",
+    "film": "Dune",
+    "year": 2021,
+    "award": "Academy Award, Best Cinematography, 2022",
+    "description": "Warm desert sepia/orange (Arrakis), high contrast, epic monumental scale -- stark and desaturated rather than vivid. (Part Two's Giedi Prime sequences are near-monochrome infrared, not represented here.)",
+    "cdl": {
+      "slope": "1.05 1.0 0.88",
+      "offset": "0.02 0.0 -0.02",
+      "power": "1.05 1.0 0.98",
+      "saturation": 0.8
+    },
+    "naturalism": 4,
+    "style_tags": [
+      "desert",
+      "epic",
+      "sci-fi",
+      "high-contrast"
+    ]
+  },
+  {
+    "id": "nestor_almendros_day_for_night",
+    "colorist": "Néstor Almendros",
+    "director": "François Truffaut",
+    "film": "Day for Night (La Nuit Américaine)",
+    "year": 1973,
+    "description": "Moderate day-for-night ('nuit américaine') -- the film Almendros shot is literally about the technique. Underexposed but close to color-neutral (a first pass pushed blue/cool and fought the Mirror grade already baked into these clips -- backed off per the Nuno), reads as dusk/early night, not a blackout. Used 22-23/08/2026 for the Green Hill dirt-path clips after abandoning the ffmpeg flashlight-beam attempt (too fragile per-shot, see DESCOBERTAS_16.2.8.md) -- plain SetCDL on the timeline items, no render needed.",
+    "cdl": {
+      "slope": "0.6 0.62 0.65",
+      "offset": "0.0 0.0 0.0",
+      "power": "1.0 1.0 1.0",
+      "saturation": 0.7
+    },
+    "naturalism": 7,
+    "style_tags": [
+      "night",
+      "day-for-night",
+      "cool",
+      "dusk"
+    ]
+  }
+]

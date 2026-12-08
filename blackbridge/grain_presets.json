@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kodak_5203_250d",
+    "stock": "Kodak Vision3 5203 250D",
+    "description": "Fine, tight daylight-balanced grain -- low ISO stock, barely visible except in shadows. Good default for the daytime dirt-path/lagoon material.",
+    "params": { "size": 0.0, "strength": 0.14, "contrast": 0.9 }
+  },
+  {
+    "id": "kodak_5219_500t",
+    "stock": "Kodak Vision3 5219 500T",
+    "description": "Heavier, visible grain -- tungsten-balanced high-speed stock, the classic night/low-light film look. Good for the hotel room and Green Hill night material.",
+    "params": { "size": 0.5, "strength": 0.26, "contrast": 1.1 }
+  },
+  {
+    "id": "kodak_5207_vision2",
+    "stock": "Kodak Vision2 5207 (250D, older emulsion)",
+    "description": "Softer, slightly coarser than the current Vision3 250D -- a bit more organic/imperfect, less clinical.",
+    "params": { "size": 0.3, "strength": 0.17, "contrast": 1.0 }
+  },
+  {
+    "id": "kodak_5299_500t_push1",
+    "stock": "Kodak 5299 500T pushed +1 stop",
+    "description": "Pushed high-speed stock -- noticeably coarse, contrasty grain, the 'this was shot in near-darkness' look. Heaviest preset here, but still fine-grained texture, not blocky.",
+    "params": { "size": 0.7, "strength": 0.32, "contrast": 1.25 }
+  },
+  {
+    "id": "super16_ektachrome_7285",
+    "stock": "Kodak Ektachrome 7285 (Super 16)",
+    "description": "Small-format 16mm grain reads coarser than 35mm at the same ISO because it's magnified more to fill the frame -- gives a rawer, more handheld/documentary texture.",
+    "params": { "size": 0.6, "strength": 0.28, "contrast": 1.15 }
+  }
+]

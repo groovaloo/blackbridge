@@ -1,0 +1,68 @@
+[
+  {
+    "id": "com.AndrewHazelden.KartaVR",
+    "name": "KartaVR (Tools.Transform, Scripts.OpenFolder)",
+    "status": "catalog-only",
+    "note": "Nuno doesn't shoot 360 video, not a priority -- catalogued but not something to actively use"
+  },
+  {
+    "id": "com.Vonk.FusionMograph",
+    "name": "Fusion Mograph",
+    "status": "catalog-only",
+    "note": "motion graphics toolkit, not yet tried"
+  },
+  {
+    "id": "com.Vonk.FusionArray",
+    "name": "Fusion Array",
+    "status": "catalog-only",
+    "note": "array/duplication toolkit, not yet tried"
+  },
+  {
+    "id": "com.SirEdric.Chemical",
+    "name": "Chemical",
+    "status": "catalog-only",
+    "note": "not yet tried"
+  },
+  {
+    "id": "com.wesuckless.SlashShell",
+    "name": "SlashShell",
+    "status": "catalog-only",
+    "note": "not yet tried"
+  },
+  {
+    "id": "com.wesuckless.Switch",
+    "name": "Switch",
+    "status": "catalog-only",
+    "note": "not yet tried"
+  },
+  {
+    "id": "com.PieterVanHoute.Yankee",
+    "name": "Yankee",
+    "status": "catalog-only",
+    "note": "not yet tried"
+  },
+  {
+    "id": "fuses-deployed",
+    "name": "Deployed .fuse plugins (found live on disk, 09/08/2026)",
+    "status": "installed-confirmed",
+    "note": "Real files found under Reactor/Deploy/Fuses/ -- POC_BlitzFXLite (Effect), MultistepBlur, MT_XGlow (Blur), Wireless / Wireless3D (Flow), ZebraVS / OverlayVS (Fusion ViewShaders), plus several Blackmagic utility fuses (Copy Metadata, Duplicate, External Matte Saver, MetaTimeCode, Frame Average, LUTCubeAnalyzer, Set Metadata)"
+  },
+  {
+    "id": "macros-deployed",
+    "name": "Deployed macros (found live on disk, 09/08/2026)",
+    "status": "installed-confirmed",
+    "note": "MediaOutUltra.setting, FBXExporterUltra.setting (IO), PipeRouter.setting (Flow)"
+  },
+  {
+    "id": "krokodove-comps",
+    "name": "Krokodove example comps pack",
+    "status": "installed-confirmed",
+    "note": "A large set of example/reference comps under Reactor/Deploy/Comps/Krokodove/ -- SeamlessLoop (directly relevant to the 360-clip loop work), TimeMapper, Kaleidoscope, Mirror, Deflicker, Noise, Bend, Stretch, Grow, Shear, Contour, Cut3D, and many more. Worth opening by hand in Fusion when a matching need comes up -- these are full example compositions, not one-node macros."
+  },
+  {
+    "id": "pirates-of-confusion",
+    "name": "\"Pirates of Confusion\" comp pack",
+    "status": "installed-confirmed",
+    "note": "Contains a BlitzFX example comp under Reactor/Deploy/Comps/Pirates of Confusion/"
+  }
+]

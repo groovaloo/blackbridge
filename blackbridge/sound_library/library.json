@@ -1,0 +1,16 @@
+[
+  {
+    "id": "heartbeat",
+    "script": "synth_heartbeat.py",
+    "name": "Heartbeat (lub-dub)",
+    "description": "Two Csound-synthesized thumps (pitch-drop + filtered noise texture, see heartbeat_thump.csd/dub_thump.csd) per beat at a constant BPM -- a resting heartbeat. Falls back to a plain sine thump if lub.wav/dub.wav aren't rendered. Use --start-speed/--end-speed for a beat that accelerates without pitch-shifting (retriggered, not time-stretched).",
+    "tags": ["percussive", "organic", "pulse", "tension"],
+    "params": {
+      "duration": "seconds of output (required)",
+      "bpm": "beats per minute, default 55.0",
+      "sr": "sample rate, default 48000",
+      "out": "output WAV path (required)"
+    },
+    "example": "python3 synth_heartbeat.py --duration 49.04 --bpm 55 --out heartbeat.wav"
+  }
+]

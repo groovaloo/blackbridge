@@ -1,0 +1,73 @@
+[
+  {
+    "category": "Compositing",
+    "tools": [
+      { "name": "Merge", "what": "Layer one image over another with blend mode/position controls -- the core compositing node everything else builds on" },
+      { "name": "Background", "what": "Solid color or gradient generator, used as a base layer" },
+      { "name": "Blend", "what": "Cross-dissolve/blend between two inputs by a single slider" }
+    ]
+  },
+  {
+    "category": "Masking / Roto",
+    "tools": [
+      { "name": "Polygon", "what": "Freeform mask shape, keyframeable points" },
+      { "name": "Ellipse / Rectangle", "what": "Simple parametric mask shapes" },
+      { "name": "Paint", "what": "Hand-painted masks/cleanup, also does basic rotoscoping" },
+      { "name": "Wand", "what": "Magic-wand style mask from color/luma similarity" }
+    ]
+  },
+  {
+    "category": "Tracking",
+    "tools": [
+      { "name": "Tracker", "what": "2D point tracker -- follow a feature across frames, output position data to other nodes" },
+      { "name": "Planar Tracker", "what": "Tracks a flat surface (e.g. to replace a screen/sign, or stabilize a plane)" },
+      { "name": "Camera Tracker", "what": "3D camera solve from 2D footage -- for inserting 3D elements that match camera movement" }
+    ]
+  },
+  {
+    "category": "Color",
+    "tools": [
+      { "name": "Color Corrector", "what": "Lift/gamma/gain wheels, similar territory to what we do with SetCDL but inside Fusion" },
+      { "name": "Hue Curves", "what": "Per-hue-range adjustment curves" },
+      { "name": "Brightness Contrast Gamma", "what": "Simple exposure-style adjustment" }
+    ]
+  },
+  {
+    "category": "Blur / Filter",
+    "tools": [
+      { "name": "Blur", "what": "Standard gaussian/box/etc blur" },
+      { "name": "Directional Blur", "what": "Motion-blur-style streak in one direction -- NOT what we built by hand for the radial zoom-blur test (that needs a true radial/zoom blur, see below)" },
+      { "name": "Glow", "what": "Soft bloom on highlights" },
+      { "name": "Sharpen", "what": "Standard sharpen" }
+    ]
+  },
+  {
+    "category": "Distort / Camera feel",
+    "tools": [
+      { "name": "Shake", "what": "Simulated handheld camera shake generator -- directly relevant to the standing 'always organic, handheld camera movement' rule. Worth testing manually in Fusion instead of hand-rolling curves in Python next time." },
+      { "name": "Camera Shake (Perturb)", "what": "Randomized wobble/perturbation, alternate approach to Shake" },
+      { "name": "Lens Distort", "what": "Barrel/pincushion lens distortion, and undistort" },
+      { "name": "Corner Positioner", "what": "Warp an image to fit 4 corner points -- e.g. compositing something onto a window/screen at an angle" },
+      { "name": "Displace", "what": "Push pixels around using another image as a displacement map" }
+    ]
+  },
+  {
+    "category": "Keying",
+    "tools": [
+      { "name": "Delta Keyer", "what": "General-purpose keyer, not just green/blue screen" },
+      { "name": "Ultra Keyer", "what": "Chroma keyer, tuned for green/blue screen" }
+    ]
+  },
+  {
+    "category": "Particles",
+    "tools": [
+      { "name": "pEmitter / pRender", "what": "Native particle system (emit + render). Not Reactor-dependent -- ships with Fusion." }
+    ]
+  },
+  {
+    "category": "Text / Titles",
+    "tools": [
+      { "name": "Text+", "what": "Fusion's title/text generator -- the thing our bridge CANNOT touch by script (confirmed, see DESCOBERTAS_16.2.8.md). Only usable by hand in the UI." }
+    ]
+  }
+]

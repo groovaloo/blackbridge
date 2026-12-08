@@ -1,0 +1,80 @@
+[
+  {
+    "id": "com.KomkomDoorn.Krokodove",
+    "name": "Krokodove",
+    "deployed": true,
+    "why": "100+ free Fusion tools, already deployed as example comps under Reactor/Deploy/Comps/Krokodove/ -- includes SeamlessLoop (loop the 360 clip natively) and TimeMapper (native speed ramping, could replace speed_ramp.py inside Fusion)."
+  },
+  {
+    "id": "com.PieterVanHoute.Loop",
+    "name": "Loop",
+    "deployed": false,
+    "why": "Toolset built specifically for feedback-loop / generative visuals in Fusion -- worth trying for the centrifuge/black-hole idea, since feedback loops are exactly how that kind of infinite-zoom-into-a-point look is usually built."
+  },
+  {
+    "id": "com.Millolab.ml_Kaleidoscope",
+    "name": "ml_Kaleidoscope",
+    "deployed": false,
+    "why": "Rotational/symmetric pattern distortion -- candidate for the centrifuge spin look."
+  },
+  {
+    "id": "com.StefanIhringer.ExponentialGlow",
+    "name": "ExponentialGlow",
+    "deployed": false,
+    "why": "Photorealistic glow with exponential falloff -- good for an accretion-disk-style halo around a black-hole convergence point."
+  },
+  {
+    "id": "com.MuseVFX.XGlow",
+    "name": "XGlow",
+    "deployed": true,
+    "why": "Already deployed (MT_XGlow.fuse). Faster iterative glow, same family as ExponentialGlow -- try this first since it's already installed."
+  },
+  {
+    "id": "com.ChristopherNodal.MultistepBlur",
+    "name": "Multistep Blur",
+    "deployed": true,
+    "why": "Already deployed. Realistic complex blur/glow -- an alternative to the hand-rolled radial zoom-blur in Python, done natively."
+  },
+  {
+    "id": "com.JacobDanell.Retimer",
+    "name": "Retimer",
+    "deployed": false,
+    "why": "Frame-accurate speed/retiming control, native to Fusion -- the in-app equivalent of speed_ramp.py, worth comparing quality/control against the Python version."
+  },
+  {
+    "id": "com.MuseVFX.GlitchTools",
+    "name": "MT_GlitchTools",
+    "deployed": false,
+    "why": "Analog/digital transmission-glitch simulation macros -- relevant to the 'simple tremor/glitch, David Lynch does a lot with very little' note in NOTAS_CURTA.md."
+  },
+  {
+    "id": "com.Millolab.HeatDistortion",
+    "name": "HeatDistortion",
+    "deployed": false,
+    "why": "Perlin-noise-based heat-shimmer distortion -- another organic, non-mechanical-looking warp option, fits the 'always handheld/organic' camera rule."
+  },
+  {
+    "id": "com.Millolab.VHS",
+    "name": "VHS",
+    "deployed": false,
+    "why": "Procedural VHS emulation -- could suit a rougher, degraded texture pass if the film ever wants that look."
+  },
+  {
+    "id": "com.PieterVanHoute.SuckLessAudio",
+    "name": "Suck Less Audio",
+    "deployed": false,
+    "why": "Reads a WAV file's amplitude directly into Fusion parameters -- lets a Fusion effect react to the heartbeat/audio track natively, instead of pre-computing timings in Python."
+  },
+  {
+    "id": "com.JiPi.AudioWaveform",
+    "name": "AudioWaveform",
+    "deployed": false,
+    "why": "Visualizes a WAV file's waveform directly in the node graph -- useful for lining up visual events (like a scream) against the audio by eye."
+  },
+  {
+    "id": "com.GregoryChalenko.DepthDefocus",
+    "name": "Depth Defocus",
+    "deployed": false,
+    "why": "Depth-map-driven defocus/DOF -- higher quality than a flat blur if any shot ever gets a depth pass (e.g. from Camera Tracker)."
+  }
+]
